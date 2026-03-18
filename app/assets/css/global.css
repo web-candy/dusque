@@ -1,0 +1,65 @@
+/* ./src/global.css */
+
+@import "tailwindcss";
+@tailwind utilities;
+
+@theme {
+  --font-display: "Slackey", "sans-serif";
+  --font-sans: "Exo-Medium", "sans-serif";
+  --color-dusque-red: #f30;
+  --color-dusque-red-light: #ff5e36;
+  --color-dusque-red-dark: #9a2406;
+  --color-dusque-yellow: #ff0;
+  --color-candy-grey: #222;
+  --color-screen-bg: #000000;
+}
+@font-face {
+  font-family: "Slackey";
+  src: url("assets/font/Slackey-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Exo-Medium";
+  src: url("assets/font/Exo-Medium.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+html,
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-screen-bg);
+  background-image: url("/assets/images/ad_series_01.svg");
+  background-position: center;
+  background-attachment: fixed;
+  color: white;
+  overflow-x: auto;
+  height: 100vh;
+}
+
+/* SCROLL BAR */
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #555;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(241, 2, 145, 0.5);
+}
+
+::-webkit-scrollbar-button {
+  color: #f09;
+}
+
+::-webkit-scrollbar-corner {
+  background-color: black;
+}
+
+/* if both the vertical and the horizontal bars appear, then perhaps the right bottom corner also needs to be styled */
+
+/* SCROLL BAR end */

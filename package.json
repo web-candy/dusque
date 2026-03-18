@@ -1,0 +1,29 @@
+{
+  "name": "dusque",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev --open",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/image": "^2.0.0",
+    "@nuxtjs/seo": "^3.4.0",
+    "@vesp/nuxt-fontawesome": "^2.0.0",
+    "nuxt": "^4.3.1",
+    "v-gsap-nuxt": "^1.5.12",
+    "vue": "^3.5.29",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@fortawesome/free-brands-svg-icons": "^7.2.0",
+    "@fortawesome/free-regular-svg-icons": "^7.2.0",
+    "@fortawesome/free-solid-svg-icons": "^7.2.0",
+    "@tailwindcss/vite": "^4.2.1",
+    "simple-analytics-vue": "^3.1.0",
+    "tailwindcss": "^4.2.1"
+  }
+}

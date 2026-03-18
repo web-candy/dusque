@@ -1,0 +1,27 @@
+#### 
+##   Force HTTPS:// 
+##   remove WWW and trailing / from files
+##   Block Ghost Spam
+####
+RewriteEngine on
+
+### ghost spam
+RewriteCond %{REMOTE_ADDR} ^104\.21\.54\.
+RewriteCond %{REMOTE_ADDR} ^172\.67\.137\.
+RewriteCond %{REMOTE_ADDR} ^172\.64\.32\.
+RewriteCond %{REMOTE_ADDR} ^173\.245\.59\.
+RewriteCond %{REMOTE_ADDR} ^77\.222\.40\.
+RewriteCond %{REMOTE_ADDR} ^77\.222\.50\.
+RewriteCond %{REMOTE_ADDR} ^89\.111\.68\.
+RewriteCond %{REMOTE_ADDR} ^38\.180\.120\.
+RewriteCond %{REMOTE_ADDR} ^172\.67\.175\.
+RewriteRule ^ - [F]
+
+## Force https and remove www
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} !^dusque\.net$ [NC]
+RewriteRule ^(.*)$ https://dusque.net/$1 [L,R=301]
+
+## Remove trailing slash if not directory
+RewriteCond %{REQUEST_FILENAME} !-d
+|\||RewriteRul(.+)/$ /$1 [R=301,L]

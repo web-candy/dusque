@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="871px" height="1787px" viewBox="0 0 871 1787" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 53.2 (72643) - https://sketchapp.com -->
+    <title>sf</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="-1.57912416%" y1="52.1291174%" x2="90.1533258%" y2="52.1287748%" id="linearGradient-1">
+            <stop stop-color="#EEEEEE" offset="0%"></stop>
+            <stop stop-color="#EDEDED" offset="21.2260374%"></stop>
+            <stop stop-color="#888686" offset="66.1028578%"></stop>
+            <stop stop-color="#D8D8D8" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="59.5895008%" x2="100%" y2="59.5894995%" id="linearGradient-2">
+            <stop stop-color="#FFFEF2" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#F2DC1F" offset="50.4386283%"></stop>
+            <stop stop-color="#FFFFFF" stop-opacity="0.00479584807" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="14.3903037%" y1="50.0784903%" x2="80.6176106%" y2="50%" id="linearGradient-3">
+            <stop stop-color="#D7D5D5" offset="0%"></stop>
+            <stop stop-color="#C3C1C1" offset="49.6265411%"></stop>
+            <stop stop-color="#AEACAC" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="sf" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <path d="M375.234046,324.211094 C216.998178,321.045101 99,308.720809 99,294 L124.975342,233.013062 L315,187 L315,118 C315,100.879173 374.098413,87 447,87 C519.901587,87 579,100.879173 579,118 L579,187 L784.375244,233.013062 L812,294 C812,309.061798 688.47196,321.614768 524.706166,324.416276 C521.324279,335.392705 489.168549,344 450,344 C410.587717,344 378.275802,335.285251 375.234052,324.211094 Z" id="Combined-Shape" fill="url(#linearGradient-1)" opacity="0.449337187"></path>
+        <path d="M427.476623,381.064164 L147.451432,1637.399 C236.650803,1672.02934 329.992534,1689.34451 427.476623,1689.34451 C524.960713,1689.34451 619.275114,1672.02934 710.419825,1637.399 L475.319284,381.064164 L427.476623,381.064164 Z" id="Path" fill="url(#linearGradient-2)" opacity="0.501163846"></path>
+        <path d="M124.975342,233.013062 C133.272534,238.51633 140.764564,241.571315 147.451432,242.178019 C233.105274,249.949447 334.987904,247.560226 438.608846,247.560226 C541.717846,247.560226 653.641788,245.964282 755.957712,238.269454 C764.323691,237.640278 773.796202,235.888147 784.375244,233.013062 L801.381752,274.913516 C784.597094,280.156535 772.143891,283.188831 764.022142,284.010402 C647.568281,295.790522 539.467671,296.474148 438.608846,296.474148 C336.73889,296.474148 234.428452,296.027902 134.678163,284.010402 C128.450469,283.260116 119.618329,280.22782 108.181742,274.913516 L124.975342,233.013062 Z" id="Path-2" fill="url(#linearGradient-3)"></path>
+    </g>
+</svg>
