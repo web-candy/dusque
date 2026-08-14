@@ -1,12 +1,11 @@
 <script setup>
-import MetaHead from "../components/MetaHead.vue";
-const product = ref({
+const pageMeta = {
   robots: "all",
   title: "Exodus Rave",
-  cannon: "raver",
-  desc: "Images of Exodus rave 1997",
+  canonical: "raver",
+  description: "Images of Exodus rave 1997",
   keywords: "rave, Exodus Rave, 1997, clophill, sandpit, Luton, 1999",
-});
+};
 const welcome = ref([
   {
     name: "Exodus Rave - Clophill Sandpit '97",
@@ -154,19 +153,13 @@ const welcome = ref([
   <header>
     <main-header></main-header>
   </header>
-  <MetaHead
-    :title="product.title"
-    :cannon="product.cannon"
-    :desc="product.desc"
-    :keywords="product.keywords"
-    :robots="product.robots"
-  />
+
   <div
-    class="mx-auto w-full items-center justify-between xl:w-3/6 pt-3"
+    class=" w-full items-center justify-between pt-3"
     ref="top"
   >
     <div>
-      <div class="pic">
+      <div class="">
         <h2 class="font-display text-2xl text-dusque-red text-center py-11">
           Exodus Raves
         </h2>
@@ -179,6 +172,7 @@ const welcome = ref([
               :src="'/dusqueData/rave/' + pic.src"
               :alt="pic.alt"
               :title="pic.alt"
+              class="mx-auto w-2/3"
               width="870"
               height="377"
               loading="lazy"
@@ -211,8 +205,8 @@ export default {
       product: {
         robots: "all",
         title: "Exodus Rave",
-        cannon: "raver",
-        desc: "Images of Exodus rave 1997",
+        canonical: "raver",
+        description: "Images of Exodus rave 1997",
         keywords: "rave, Exodus Rave, 1997, clophill, sandpit, Luton, 1999",
       },
       welcome: [
@@ -368,8 +362,3 @@ export default {
 };
 </script>
 
-<style>
-.detail {
-  padding: 0 15px;
-}
-</style>

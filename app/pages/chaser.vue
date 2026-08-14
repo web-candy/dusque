@@ -1,7 +1,6 @@
 <script setup>
-import MetaHead from "../components/MetaHead.vue";
 import TurnTable from "../components/TurnTable.vue";
-const product = ref({
+const pageMeta = {
   robots: "all",
   track: 12,
   title: "chaser",
@@ -9,21 +8,15 @@ const product = ref({
   audio: "chaser",
   copy: "Dusque 2010",
   tunecode: "141112BV",
-  desc: "Dusque tunes - features: distorted jangly guitar sample, downbeat, vox pads",
+  description:
+    "Dusque tunes - features: distorted jangly guitar sample, downbeat, vox pads",
   keywords:
     "chaser, tracks, PRS tunecode, cuesheet, film, online music, car chaser drum and bass a hit with a bullet",
-});
+};
 </script>
 <template>
-  <MetaHead
-    :title="product.title"
-    :cannon="product.audio"
-    :desc="product.desc"
-    :keywords="product.keywords"
-    :robots="product.robots"
-  />
   <div>
-    <turn-table :select="product.track"></turn-table>
+    <turn-table :pageMeta="pageMeta"></turn-table>
     <div class="w-auto right-0 absolute bottom-0 sm:block hidden">
       <a
         href="https://dashboard.simpleanalytics.com/dusque.net?utm_source=dusque.net&utm_content=badge"

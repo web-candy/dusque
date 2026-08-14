@@ -1,13 +1,13 @@
 <script setup>
-import MetaHead from "../components/MetaHead.vue";
-const product = ref({
+const pageMeta = {
   robots: "all",
   title: "Gear",
-  cannon: "gear",
-  desc: "dusque - information on musical instruments ,synthezisers - Ableton Live 9 is used on a laptop to run samples these are triggered live via USB MIDI from the Novation Launchkey 49 - with a Sei Bass original 4 string Headless",
+  canonical: "gear",
+  description:
+    "dusque - information on musical instruments ,synthezisers - Ableton Live 9 is used on a laptop to run samples these are triggered live via USB MIDI from the Novation Launchkey 49 - with a Sei Bass original 4 string Headless",
   keywords:
     "ableton live, launchkey, launch pad, arturia, fairlight, t-shirt, dance, roland, synth, Sei Bass, siel mono",
-});
+};
 const welcome = ref([
   {
     name: "Ableton Live 10",
@@ -170,65 +170,62 @@ const welcome = ref([
 ]);
 </script>
 <template>
-  <header>
-    <main-header></main-header>
-  </header>
-  <MetaHead
-    :title="product.title"
-    :cannon="product.cannon"
-    :desc="product.desc"
-    :keywords="product.keywords"
-    :robots="product.robots"
-  />
-  <div class="mx-auto w-full items-center justify-between xl:w-3/6" ref="top">
-    <div>
-      <h1 class="font-display text-5xl text-dusque-red text-center py-11">
-        Gear
-      </h1>
-      <div>
-        <div v-for="pic in welcome" :key="pic.id">
-          <div class="bg-neutral-900 text-neutral-100 text-xl mb-4">
-            <h2 class="font-display sm:text-3xl text-xl px-2 text-center">
-              {{ pic.name }}
-            </h2>
-            <router-link :to="pic.url">
-              <NuxtImg
-              class="w-full"
-                :src="'/dusqueData/img/' + pic.src"
-                :alt="pic.alt"
-                :title="pic.alt"
-                width="870"
-                height="377"
-                loading="lazy"
-              />
-            </router-link>
-            <p class="pb-6 pt-1 px-2">{{ pic.text }}</p>
+  <PageLayout :pageMeta="pageMeta">
+    <template v-slot:pageMid>
+      <div
+        class="mx-auto w-full items-center justify-between"
+        ref="top"
+      >
+        <div>
+          <h1 class="font-display text-5xl text-dusque-red text-center py-11">
+            Gear
+          </h1>
+          <div>
+            <div v-for="pic in welcome" :key="pic.id">
+              <div class="bg-neutral-900 text-neutral-100 text-xl mb-4">
+                <h2 class="font-display sm:text-3xl text-xl px-2 text-center">
+                  {{ pic.name }}
+                </h2>
+                <router-link :to="pic.url">
+                  <NuxtImg
+                    class="w-full"
+                    :src="'/dusqueData/img/' + pic.src"
+                    :alt="pic.alt"
+                    :title="pic.alt"
+                    width="870"
+                    height="377"
+                    loading="lazy"
+                  />
+                </router-link>
+                <p class="pb-6 pt-1 px-2">{{ pic.text }}</p>
+              </div>
+              <div
+                v-if="pic.news"
+                class="pb-6 pt-1 px-2 bg-neutral-700 text-neutral-100 text-lg text-justify"
+              >
+                <p v-for="report in pic.news" :key="report.id">
+                  {{ report.para }}
+                </p>
+                <p>{{ pic.small }}</p>
+              </div>
+            </div>
+            <div class="pic">
+              <p>
+                take a look at what they do @
+                <a class="topb" href="https://www.seibass.com" target="_blank"
+                  >www.seibass.com</a
+                >
+              </p>
+            </div>
+            <div class="pic">
+              <p>
+                <br />
+                <br />
+              </p>
+            </div>
           </div>
-          <div
-            v-if="pic.news"
-            class="pb-6 pt-1 px-2 bg-neutral-700 text-neutral-100 text-lg text-justify"
-          >
-            <p v-for="report in pic.news" :key="report.id">
-              {{ report.para }}
-            </p>
-            <p>{{ pic.small }}</p>
-          </div>
-        </div>
-        <div class="pic">
-          <p>
-            take a look at what they do @
-            <a class="topb" href="https://www.seibass.com" target="_blank"
-              >www.seibass.com</a
-            >
-          </p>
-        </div>
-        <div class="pic">
-          <p>
-            <br />
-            <br />
-          </p>
         </div>
       </div>
-    </div>
-  </div>
+    </template>
+  </PageLayout>
 </template>

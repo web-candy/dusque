@@ -1,19 +1,19 @@
 <script setup>
-import MetaHead from "../components/MetaHead.vue";
-const product = ref({
+const pageMeta = {
   robots: "all",
   title: "Video",
-  cannon: "video",
-  desc: "dusque - bpm tv show 90s, SF control inteviewed on BPM - Channel 4",
+  canonical: "video",
+  description:
+    "dusque - bpm tv show 90s, SF control inteviewed on BPM - Channel 4",
   keywords:
     "bpm tv show 90s, Channel 4, dance, trance, deadcore, bpm episode 44, video, youtube, hmw, fuel, live, mirrorball",
-});
+};
 const video = ref([
   {
-    name: "SF control on BPM - Channel 4",
+    name: "SF control - BPM Channel 4",
     poster: "bpm.jpg",
     src: "sf-control-bpm-interview",
-    text: "BEATS PER MINUTE (EPISODE 0044) - (music &copy; 1993 sf-control)",
+    text: "BPM  - (music &copy; 1993 sf-control)",
   },
   {
     name: "Dusque @ PavLive, Harpenden ",
@@ -22,7 +22,7 @@ const video = ref([
     text: "Pav Live (dusque &copy; 2009)",
   },
   {
-    name: "MirrorBall @ PavLive, Harpenden ",
+    name: "MirrorBall @ PavLive ",
     poster: "pavlive-5.jpg",
     src: "MirrorBall-Dusque-at-PavLive",
     text: "(dusque &copy; 2009)",
@@ -48,54 +48,52 @@ const video = ref([
 ]);
 </script>
 <template>
-  <header>
-    <main-header></main-header>
-  </header>
-  <MetaHead
-    :title="product.title"
-    :cannon="product.cannon"
-    :desc="product.desc"
-    :keywords="product.keywords"
-    :robots="product.robots"
-  />
-  <div
-    class="mx-auto w-full items-center justify-between md:w-7/8 sm:w-5/6"
-    ref="top"
-  >
-    <div>
-      <h1 class="py-11 text-center font-display text-5xl text-dusque-red">
-        Videos
-      </h1>
-
+  <PageLayout :pageMeta="pageMeta">
+    <template v-slot:pageMid>
       <div
-        class="mx-auto mb-8 lg:float-left lg:w-1/2 2xl:w-1/3"
-        v-for="vid in video"
-        :key="vid.id"
+        class="mx-auto w-full items-center justify-between"
+        ref="top"
       >
-        <div class="bg-neutral-900 text-neutral-100 lg:mx-1 2xl:mx-1">
-          <h5 class="text-center font-display sm:text-2xl md:text-lg">
-            {{ vid.name }}
-          </h5>
-          <video
-            class="mx-auto w-full items-center"
-            controls
-            :poster="'../dusqueData/img/poster/' + vid.poster"
+        <div>
+          <h1 class="py-11 text-center font-display text-5xl text-dusque-red">
+            Videos
+          </h1>
+
+          <div
+            class="mx-auto mb-8 lg:float-left lg:w-1/2 2xl:w-1/3"
+            v-for="vid in video"
+            :key="vid.id"
           >
-            <source
-              :src="'../dusqueData/audio-video/video-webm/' + vid.src + '.webm'"
-              type="video/webm "
-            />
-            <source
-              :src="'../dusqueData/audio-video/video-mp4/' + vid.src + '.mp4'"
-              type="video/mp4"
-            />
-          </video>
-          <div class="text-sm text-dusque-yellow">
-            <p class="px-2 py-1" v-html="vid.text"></p>
+            <div class="bg-neutral-900 text-neutral-100 lg:mx-1 2xl:mx-1">
+              <h5 class="text-center font-display sm:text-2xl md:text-lg">
+                {{ vid.name }}
+              </h5>
+              <video
+                class="mx-auto w-full items-center"
+                controls
+                :poster="'../dusqueData/img/poster/' + vid.poster"
+              >
+                <source
+                  :src="
+                    '../dusqueData/audio-video/video-webm/' + vid.src + '.webm'
+                  "
+                  type="video/webm "
+                />
+                <source
+                  :src="
+                    '../dusqueData/audio-video/video-mp4/' + vid.src + '.mp4'
+                  "
+                  type="video/mp4"
+                />
+              </video>
+              <div class="text-sm text-dusque-yellow">
+                <p class="px-2 py-1" v-html="vid.text"></p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </div>
-</template>
+    </template>
 
+  </PageLayout>
+</template>

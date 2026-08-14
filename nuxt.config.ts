@@ -1,4 +1,3 @@
-
 // https://nuxt.com/docs/api/configuration/nuxt-config
 import tailwindcss from "@tailwindcss/vite";
 
@@ -10,12 +9,7 @@ export default defineNuxtConfig({
   vite: {
     plugins: [tailwindcss()] as any,
   },
-  modules: [
-    "@nuxt/image", 
-    "@nuxtjs/seo", 
-    "@vesp/nuxt-fontawesome", 
-    "v-gsap-nuxt"
-],
+  modules: ["@nuxt/image", "@nuxtjs/seo", "@vesp/nuxt-fontawesome", "v-gsap-nuxt", "@pinia/nuxt"],
   site: {
     url: "https://dusque.net",
     name: "dusque",

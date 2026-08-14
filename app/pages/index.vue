@@ -1,13 +1,13 @@
 <script setup>
-import MetaHead from "../components/MetaHead.vue";
-const headLines = ref({
+const pageMeta = {
   robots: "all",
   title: "Welcome",
-  cannon: "",
-  desc: "Dusque an original band playing dance music from trance and rave to house with a techno funk edge..its dancey and got samples in it.",
+  canonical: "",
+  description:
+    "Dusque an original band playing dance music from trance and rave to house with a techno funk edge..its dancey and got samples in it.",
   keywords:
     "Roland Alderson, Lynda Alderson, Derek Vann, James Crockett, Dave Dorrell, Brenda Tuohy, sf control, bpm tv show 90s, techno, funk Dusque, sf control, festival, exodus, channel 4, the roadmender, the rock garden, the wheatsheaf, dunstable",
-});
+};
 const welcome = ref([
   {
     name: "",
@@ -298,71 +298,69 @@ const welcome = ref([
 ]);
 </script>
 <template>
-  <header>
-    <main-header></main-header>
-  </header>
-  <MetaHead
-    :title="headLines.title"
-    :cannon="headLines.cannon"
-    :desc="headLines.desc"
-    :keywords="headLines.keywords"
-    :robots="headLines.robots"
-  />
-  <div
-    class="mx-auto w-full items-center justify-between xl:w-3/6 pt-20"
-    ref="top"
-  >
-    <div class="mx-auto items-center justify-between lg:w-2/6 sm:w-3/6 w-4/6">
-      <NuxtLink to="/">
-        <img src="/assets/images/dusque_.svg" alt="dusque" title="dusque" />
-      </NuxtLink>
-    </div>
-    <h1
-      class="font-display sm:text-5xl text-3xl text-dusque-red text-center py-11 px-2"
-    >
-      specializing in dance music for today &amp; the future
-    </h1>
-
-    <div>
-      <div v-for="pic in welcome" :key="pic.id">
-        <div class="bg-neutral-900 text-neutral-100 text-xl mb-4">
-          <h2 class="font-display text-3xl px-2 text-center">{{ pic.name }}</h2>
-          <a :href="pic.url">
-            <NuxtImg
-            class="w-full"
-              :src="'/dusqueData/img/' + pic.src"
-              :alt="pic.alt"
-              :title="pic.alt"
-              width="870"
-              height="377"
-              loading="lazy"
-            />
-          </a>
-          <a
-            class="inline-block h-10 px-4 py-1 w-auto rounded-full border-2 hover:bg-black hover:border-dusque-yellow border-dusque-red bg-dusque-red p-0 text-dusque-yellow active:bg-black active:border-dusque-yellow focus:bg-black focus:border-dusque-yellow cursor-pointer text"
-            v-if="pic.urlText"
-            :href="pic.url"
-            >{{ pic.urlText }}</a
-          >
-          <div class="pb-6 pt-1 px-2"><p v-html="pic.text"></p></div>
-        </div>
+  <PageLayout :pageMeta="pageMeta">
+    <template v-slot:pageMid>
+      <div
+        class="mx-auto w-full items-center justify-between pt-20"
+        ref="top"
+      >
         <div
-          v-if="pic.news"
-          class="pb-6 pt-1 px-2 bg-neutral-700 text-neutral-100 text-lg text-justify"
+          class="mx-auto items-center justify-between lg:w-2/6 sm:w-3/6 w-4/6"
         >
-          <p
-            v-for="report in pic.news"
-            :key="report.id"
-            v-html="report.para"
-          ></p>
-          <p class="text-sm text-dusque-yellow" v-html="pic.small"></p>
+          <NuxtLink to="/">
+            <img src="/assets/images/dusque_.svg" alt="dusque" title="dusque" />
+          </NuxtLink>
+        </div>
+        <h1
+          class="font-display sm:text-5xl text-3xl text-dusque-red text-center py-11 px-2"
+        >
+          specializing in dance music for today &amp; the future 
+        </h1>
+
+        <div>
+          <div v-for="pic in welcome" :key="pic.id">
+            <div class="bg-neutral-900 text-neutral-100 text-xl mb-4">
+              <h2 class="font-display text-3xl px-2 text-center">
+                {{ pic.name }}
+              </h2>
+              <a :href="pic.url">
+                <NuxtImg
+                  class="w-full"
+                  :src="'/dusqueData/img/' + pic.src"
+                  :alt="pic.alt"
+                  :title="pic.alt"
+                  width="870"
+                  height="377"
+                  loading="lazy"
+                />
+              </a>
+              <a
+                class="inline-block h-10 px-4 py-1 w-auto rounded-full border-2 hover:bg-black hover:border-dusque-yellow border-dusque-red bg-dusque-red p-0 text-dusque-yellow active:bg-black active:border-dusque-yellow focus:bg-black focus:border-dusque-yellow cursor-pointer text"
+                v-if="pic.urlText"
+                :href="pic.url"
+                >{{ pic.urlText }}</a
+              >
+              <div class="pb-6 pt-1 px-2"><p v-html="pic.text"></p></div>
+            </div>
+            <div
+              v-if="pic.news"
+              class="pb-6 pt-1 px-2 bg-neutral-700 text-neutral-100 text-lg text-justify"
+            >
+              <p
+                v-for="report in pic.news"
+                :key="report.id"
+                v-html="report.para"
+              ></p>
+              <p class="text-sm text-dusque-yellow" v-html="pic.small"></p>
+            </div>
+          </div>
+          <div class="pic">
+            <p>
+              <br />
+            </p>
+          </div>
         </div>
       </div>
-      <div class="pic">
-        <p>
-          <br />
-        </p>
-      </div>
-    </div>
-  </div>
+    </template>
+  </PageLayout>
 </template>
