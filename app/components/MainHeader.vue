@@ -25,9 +25,9 @@
       ></a>
     </div>
     <div
-      class="mx-auto w-84 items-center bg-neutral-900/70 h-auto px-2 py-2 sm:rounded-full mb-4"
+      class="mx-auto sm:w-100 w-93 items-center bg-neutral-900/70 h-auto px-2 py-2 sm:rounded-full mb-4"
     >
-      <ul class="relative flex items-center space-x-2.5">
+      <ul class="relative flex items-center sm:space-x-2.5 space-x-1">
         <li>
           <NuxtLink
             class="inline-block h-14 w-14 rounded-full border-2 hover:bg-black hover:border-dusque-yellow border-dusque-red bg-dusque-red px-2 text-dusque-yellow active:bg-black active:border-dusque-yellow focus:bg-black focus:border-dusque-yellow"
@@ -44,7 +44,7 @@
         <li>
           <NuxtLink
             class="inline-block h-14 w-14 rounded-full border-2 hover:bg-black hover:border-dusque-yellow border-dusque-red bg-dusque-red px-2 text-dusque-yellow active:bg-black active:border-dusque-yellow focus:bg-black focus:border-dusque-yellow"
-            to="/video"
+            to="/video/"
             name="video"
             title="video"
           >
@@ -57,7 +57,7 @@
         <li>
           <NuxtLink
             class="inline-block h-14 w-14 rounded-full border-2 hover:bg-black hover:border-dusque-yellow border-dusque-red bg-dusque-red px-2 text-dusque-yellow active:bg-black active:border-dusque-yellow focus:bg-black focus:border-dusque-yellow"
-            to="/track-star"
+            to="/track-star/"
             name="tracks"
             title="tracks"
           >
@@ -70,7 +70,7 @@
         <li>
           <NuxtLink
             class="inline-block h-14 w-14 rounded-full border-2 hover:bg-black hover:border-dusque-yellow border-dusque-red bg-dusque-red px-2 text-dusque-yellow active:bg-black active:border-dusque-yellow focus:bg-black focus:border-dusque-yellow"
-            to="/gear"
+            to="/gear/"
             name="gear"
             title="gear"
           >
@@ -83,7 +83,20 @@
         <li>
           <NuxtLink
             class="inline-block h-14 w-14 rounded-full border-2 hover:bg-black hover:border-dusque-yellow border-dusque-red bg-dusque-red px-2 text-dusque-yellow active:bg-black active:border-dusque-yellow focus:bg-black focus:border-dusque-yellow"
-            to="/contact-us"
+            to="/faq/"
+            name="faq"
+            title="faq"
+          >
+            <font-awesome
+              icon="fa-circle-question"
+              class="relative top-2.5 mx-auto w-full items-center text-3xl text-dusque-yellow"
+            />
+          </NuxtLink>
+        </li>
+        <li>
+          <NuxtLink
+            class="inline-block h-14 w-14 rounded-full border-2 hover:bg-black hover:border-dusque-yellow border-dusque-red bg-dusque-red px-2 text-dusque-yellow active:bg-black active:border-dusque-yellow focus:bg-black focus:border-dusque-yellow"
+            to="/contact-us/"
             name="contact"
             title="contact"
           >

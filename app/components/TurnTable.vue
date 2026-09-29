@@ -14,7 +14,7 @@ const props = defineProps({
 });
 
 useHead({
-  title: props.pageMeta.title,
+  title: "Listen to " + props.pageMeta.title + " - Auto Jukebox",
   meta: [
     { name: "description", content: props.pageMeta.description },
     { name: "keywords", content: props.pageMeta.keywords },
@@ -23,14 +23,14 @@ useHead({
     { property: "og:description", content: props.pageMeta.description },
     {
       property: "og:url",
-      content: SiteName.sitename + props.pageMeta.audio,
+      content: SiteName.sitename + props.pageMeta.audio + "/",
     },
   ],
 
   link: [
     {
       rel: "canonical",
-      href: SiteName.sitename + props.pageMeta.audio,
+      href: SiteName.sitename + props.pageMeta.audio + "/",
     },
   ],
 });
@@ -38,8 +38,8 @@ gsap.registerPlugin(MotionPathPlugin);
 
 const router = useRouter();
 
-const total = 21;
-const loc = "dusqueData/audio-video/tracks/";
+const total = 22;
+const loc = "/dusqueData/audio-video/tracks/";
 
 const tracks = reactive([
   {
@@ -210,6 +210,7 @@ const tracks = reactive([
     copy: "Dusque 2010",
     tunecode: "141111KM",
   },
+
   {
     name: "weird",
     img: "track-8.svg",
@@ -217,6 +218,14 @@ const tracks = reactive([
     text: "dark howling from the off beat caves",
     copy: "Dusque 2010",
     tunecode: "141112CQ",
+  },
+  {
+    name: "steady-now",
+    img: "track-23.png",
+    audio: "steady-now",
+    text: "s s s steddy now, steady now, steady now, steady now",
+    copy: "Dusque 1996",
+    tunecode: "--------",
   },
 ]);
 
@@ -259,7 +268,7 @@ function next(track) {
   }
   //shuffleM([...tracks]);
   play.value = false;
-  router.push("/" + tracks[idx].audio);
+  router.push("/" + tracks[idx].audio + "/");
 }
 
 function prev(track) {
@@ -274,7 +283,7 @@ function prev(track) {
   }
   //if (audioElement.value) audioElement.value.pause();
   play.value = false;
-  router.push("/" + tracks[idx].audio);
+  router.push("/" + tracks[idx].audio + "/");
 }
 
 function pause() {
@@ -305,11 +314,11 @@ onMounted(() => {
 <template>
   <main>
     <div
-      class="relative mx-auto my-4 block h-[calc(100vh-80px)]  items-center justify-between hi rounded-t-full border-4 border-dotted border-dusque-red bg--to-t from-black/70 to-blue-300/30 p-4 sm:border-8 sm:p-4 sm:w-170"
+      class="relative mx-auto my-4 block h-[calc(100vh-80px)] items-center justify-between rounded-t-full border-4 border-dotted border-dusque-red from-black/70 to-blue-300/30 p-4 sm:border-8 sm:p-4 sm:w-170"
       ref="top"
     >
-      <div class="max-h-screen">
-        <div id="fan-box" class="relative top-0 sm:h-270 text-center">
+      <div>
+        <div id="fan-box" class="relative top-0 sm:h-auto text-center">
           <div
             ref="fan"
             id="fan"
@@ -320,12 +329,12 @@ onMounted(() => {
             </div>
           </div>
 
-          <div class="absolute top-48 block h-1/2 w-full text-center sm:top-96">
-            <div
-              class="absolute -top-40 my-10 block h-screen w-full sm:-top-96"
-            >
+          <div
+            class="absolute top-40 block h-auto w-full text-center sm:top-76"
+          >
+            <div class="absolute -top-40 my-10 block w-full sm:-top-80">
               <div
-                class="relative mx-auto h-screen w-3/6 items-center rounded-t-full border-4 border-dashed border-black bg-black/50 py-10 sm:top-20 sm:border-8 sm:px-8 sm:py-20"
+                class="relative mx-auto h-full w-3/5 items-center rounded-t-full border-4 border-dashed border-black bg-black/50 py-10 sm:top-20 sm:border-8 sm:px-8 sm:py-20"
               >
                 <NuxtLink to="/">
                   <img
@@ -335,9 +344,16 @@ onMounted(() => {
                     title="dusque"
                   />
                 </NuxtLink>
+                <div class="relative mx-auto sm:px-14 sm:pt-0 pt-3 p-1 sm:top-0 -top-4">
+                  <iframe
+                    scrolling="no"
+                    style="border: 0; width: 100%; height: 33px"
+                    src="https://bandcamp.com/band_follow_button_classic/2954371049"
+                  ></iframe>
+                </div>
               </div>
             </div>
-            <div class="w-full mb-3">
+            <div class="w-full sm:mb-3">
               <div
                 class="tune relative mx-auto block w-full bg-neutral-600/50 py-2 text-center font-normal text-slate-100 sm:w-2/3 sm:rounded-full"
               >
@@ -350,7 +366,7 @@ onMounted(() => {
             </div>
             <div
               @click="startPlay(props.pageMeta.track)"
-              class="absolute w-full sm:h-auto h-90 overflow-hidden"
+              class="relative w-full sm:h-auto h-90 overflow-hidden"
             >
               <div class="relative h-auto w-full float-right">
                 <img
@@ -363,7 +379,7 @@ onMounted(() => {
                 />
               </div>
               <div
-                class="absolute bottom-0 w-full bg-slate-950/50 py-3 text-slate-100"
+                class="relative bottom-0 w-full py-3 text-slate-100"
               >
                 <h2 class="font-display text-2xl">
                   {{ props.pageMeta.title }}
@@ -374,81 +390,80 @@ onMounted(() => {
               </div>
             </div>
           </div>
-          
         </div>
-        <div class="sm:relative fixed sm:bottom-60 bottom-0 z-20 mx-auto">
-            <div
-              class="mx-auto w-86 items-center bg-neutral-900/70 h-auto px-2 py-2 sm:rounded-full mb-4 border-4 border-dusque-red"
-            >
-              <ul class="relative flex items-center space-x-2.5">
-                <li>
-                  <button
-                    @click="pause()"
-                    class="inline-block h-14 w-14 rounded-full border-2 hover:bg-black hover:border-dusque-yellow border-dusque-red bg-dusque-red p-0 text-dusque-yellow active:bg-black active:border-dusque-yellow focus:bg-black focus:border-dusque-yellow"
-                    name="pause"
-                    title="pause"
-                  >
-                    <font-awesome
-                      icon=" fa-circle-stop"
-                      class="relative top-0.5 mx-auto w-full items-center text-3xl text-dusque-yellow"
-                    />
-                  </button>
-                </li>
-                <li>
-                  <button
-                    @click="prev(props.pageMeta.track)"
-                    class="inline-block h-14 w-14 rounded-full border-2 hover:bg-black hover:border-dusque-yellow border-dusque-red bg-dusque-red p-0 text-dusque-yellow active:bg-black active:border-dusque-yellow focus:bg-black focus:border-dusque-yellow"
-                    name="previous"
-                    title="previous"
-                  >
-                    <font-awesome
-                      icon=" fa-circle-arrow-left"
-                      class="relative top-0.5 mx-auto w-full items-center text-3xl text-dusque-yellow"
-                    />
-                  </button>
-                </li>
-                <li>
-                  <button
-                    @click="startPlay(props.pageMeta.track)"
-                    class="inline-block h-14 w-14 rounded-full border-2 hover:bg-black hover:border-dusque-yellow border-dusque-red bg-dusque-red p-0 text-dusque-yellow active:bg-black active:border-dusque-yellow focus:bg-black focus:border-dusque-yellow"
-                    name="play"
-                    :title="'play ' + tracks[props.pageMeta.track].name"
-                  >
-                    <font-awesome
-                      icon=" fa-circle-play"
-                      class="relative top-0.5 mx-auto w-full items-center text-3xl text-dusque-yellow"
-                    />
-                  </button>
-                </li>
-                <li>
-                  <button
-                    @click="next(props.pageMeta.track)"
-                    class="inline-block h-14 w-14 rounded-full border-2 hover:bg-black hover:border-dusque-yellow border-dusque-red bg-dusque-red p-0 text-dusque-yellow active:bg-black active:border-dusque-yellow focus:bg-black focus:border-dusque-yellow"
-                    name="next"
-                    title="next"
-                  >
-                    <font-awesome
-                      icon=" fa-circle-arrow-right"
-                      class="relative top-0.5 mx-auto w-full items-center text-3xl text-dusque-yellow"
-                    />
-                  </button>
-                </li>
-                <li>
-                  <button
-                    @click="exit()"
-                    class="inline-block h-14 w-14 rounded-full border-2 hover:bg-black hover:border-dusque-yellow border-dusque-red bg-dusque-red p-0 text-dusque-yellow active:bg-black active:border-dusque-yellow focus:bg-black focus:border-dusque-yellow"
-                    name="exit"
-                    title="exit"
-                  >
-                    <font-awesome
-                      icon="fa-circle-xmark"
-                      class="relative top-0.5 mx-auto w-full items-center text-3xl text-dusque-yellow"
-                    />
-                  </button>
-                </li>
-              </ul>
-            </div>
+        <div class="sm:relative top-53 relative mx-auto">
+          <div
+            class="mx-auto w-86 items-center bg-neutral-900/70 h-auto px-2 py-2 sm:rounded-full mb-4 border-4 border-dusque-red"
+          >
+            <ul class="relative flex items-center space-x-2.5">
+              <li>
+                <button
+                  @click="pause()"
+                  class="inline-block h-14 w-14 rounded-full border-2 hover:bg-black hover:border-dusque-yellow border-dusque-red bg-dusque-red p-0 text-dusque-yellow active:bg-black active:border-dusque-yellow focus:bg-black focus:border-dusque-yellow"
+                  name="pause"
+                  title="pause"
+                >
+                  <font-awesome
+                    icon=" fa-circle-stop"
+                    class="relative top-0.5 mx-auto w-full items-center text-3xl text-dusque-yellow"
+                  />
+                </button>
+              </li>
+              <li>
+                <button
+                  @click="prev(props.pageMeta.track)"
+                  class="inline-block h-14 w-14 rounded-full border-2 hover:bg-black hover:border-dusque-yellow border-dusque-red bg-dusque-red p-0 text-dusque-yellow active:bg-black active:border-dusque-yellow focus:bg-black focus:border-dusque-yellow"
+                  name="previous"
+                  title="previous"
+                >
+                  <font-awesome
+                    icon=" fa-circle-arrow-left"
+                    class="relative top-0.5 mx-auto w-full items-center text-3xl text-dusque-yellow"
+                  />
+                </button>
+              </li>
+              <li>
+                <button
+                  @click="startPlay(props.pageMeta.track)"
+                  class="inline-block h-14 w-14 rounded-full border-2 hover:bg-black hover:border-dusque-yellow border-dusque-red bg-dusque-red p-0 text-dusque-yellow active:bg-black active:border-dusque-yellow focus:bg-black focus:border-dusque-yellow"
+                  name="play"
+                  :title="'play ' + tracks[props.pageMeta.track].name"
+                >
+                  <font-awesome
+                    icon=" fa-circle-play"
+                    class="relative top-0.5 mx-auto w-full items-center text-3xl text-dusque-yellow"
+                  />
+                </button>
+              </li>
+              <li>
+                <button
+                  @click="next(props.pageMeta.track)"
+                  class="inline-block h-14 w-14 rounded-full border-2 hover:bg-black hover:border-dusque-yellow border-dusque-red bg-dusque-red p-0 text-dusque-yellow active:bg-black active:border-dusque-yellow focus:bg-black focus:border-dusque-yellow"
+                  name="next"
+                  title="next"
+                >
+                  <font-awesome
+                    icon=" fa-circle-arrow-right"
+                    class="relative top-0.5 mx-auto w-full items-center text-3xl text-dusque-yellow"
+                  />
+                </button>
+              </li>
+              <li>
+                <button
+                  @click="exit()"
+                  class="inline-block h-14 w-14 rounded-full border-2 hover:bg-black hover:border-dusque-yellow border-dusque-red bg-dusque-red p-0 text-dusque-yellow active:bg-black active:border-dusque-yellow focus:bg-black focus:border-dusque-yellow"
+                  name="exit"
+                  title="exit"
+                >
+                  <font-awesome
+                    icon="fa-circle-xmark"
+                    class="relative top-0.5 mx-auto w-full items-center text-3xl text-dusque-yellow"
+                  />
+                </button>
+              </li>
+            </ul>
           </div>
+        </div>
       </div>
     </div>
   </main>

@@ -1,7 +1,7 @@
 <script setup>
 const pageMeta = {
   robots: "all",
-  title: "Welcome",
+  title: "Electronic Dance Music, Rave, House and Techno-Funk",
   canonical: "",
   description:
     "Dusque an original band playing dance music from trance and rave to house with a techno funk edge..its dancey and got samples in it.",
@@ -10,47 +10,47 @@ const pageMeta = {
 };
 const welcome = ref([
   {
-    name: "",
-    url: "/gear",
+    name: "dusque back to sf control a history",
+    url: "/gear/",
     urlText: "",
-    src: "watford-2014-dusque-2.jpg",
-    alt: "Dusque at Watford",
-    text: "Dusque an original band playing dance music from trance and rave to house with a techno funk edge..it's dancey and got samples in it....OK come and see us and then try to describe our sound :)",
+    src: "pick-up.jpg",
+    alt: "Dusque in a Fun pck-up",
+    text: "Dusque in a Felicia Fun Pick-up 2026",
   },
-  {
-    name: "sf control to dusque a history",
-    url: "/gear",
+    {
+    name: "2012",
+    url: "/gear/",
     urlText: "",
     src: "pav-2012-derek1.jpg",
-    alt: "SF CONTROL at pav live 2012 (Derek Vann)",
-    text: "SF CONTROL at pav live 2012 (Derek Vann)",
+    alt: "Dusque at pav live 2012 (Derek Vann)",
+    text: "Dusque at pav live 2012 (Derek Vann)",
   },
   {
-    name: "2012",
-    url: "/gear",
+    name: "",
+    url: "/gear/",
     urlText: "",
     src: "pav-2012-1.jpg",
-    alt: "SF CONTROL at pav live 2012 (Derek and Roland)",
-    text: "SF CONTROL at pav live 2012 (Derek Vann and Roland Alderson)",
+    alt: "Dusque at pav live 2012 (Derek and Roland)",
+    text: "Dusque at pav live 2012 (Derek Vann and Roland Alderson)",
   },
   {
     name: "",
-    url: "/gear",
+    url: "/gear/",
     src: "pav-2012-lynda-2.jpg",
-    alt: "SF CONTROL at pav live 2012 Lynda",
-    text: "SF CONTROL at pav live 2012 Lynda Alderson",
+    alt: "Dusque at pav live 2012 Lynda",
+    text: "Dusque at pav live 2012 Lynda Alderson",
   },
   {
     name: "",
-    url: "/gear",
+    url: "/gear/",
     urlText: "",
     src: "pav-2012-lynda.jpg",
-    alt: "SF CONTROL at pav live 2012 Lynda",
-    text: "SF CONTROL at pav live 2012 Lynda Alderson",
+    alt: "Dusque at pav live 2012 Lynda",
+    text: "Dusque at pav live 2012 Lynda Alderson",
   },
   {
     name: "",
-    url: "/gear",
+    url: "/gear/",
     urlText: "",
     src: "eastwood_controlroom.jpg",
     alt: "dusque at eastwood recording",
@@ -58,7 +58,7 @@ const welcome = ref([
   },
   {
     name: "",
-    url: "/gear",
+    url: "/gear/",
     urlText: "see gear",
     src: "EastEndValleyFestival2009-roland.jpg",
     alt: "Roland Alderson and TNT Sound System",
@@ -66,7 +66,7 @@ const welcome = ref([
   },
   {
     name: "",
-    url: "/gear",
+    url: "/gear/",
     urlText: "see gear",
     src: "EastEndValleyFestival2009-lynda.jpg",
     alt: "Lynda with Status Bass and TNT Sound System",
@@ -74,7 +74,7 @@ const welcome = ref([
   },
   {
     name: "2009 - Festivals",
-    url: "/gear",
+    url: "/gear/",
     urlText: "",
     src: "EastEndValleyFestival2009-dusque.jpg",
     alt: "dusque @ East End Valley Festival 2009",
@@ -82,7 +82,7 @@ const welcome = ref([
   },
   {
     name: "",
-    url: "/gear",
+    url: "/gear/",
     urlText: "",
     src: "para_EastEndValley_2009.jpg",
     alt: "Para @ East End Valley Festival",
@@ -90,7 +90,7 @@ const welcome = ref([
   },
   {
     name: "",
-    url: "/gear",
+    url: "/gear/",
     urlText: "",
     src: "EastEndValleyFestival2009-bo.jpg",
     alt: "Bo @ East End Valley Festival",
@@ -98,7 +98,7 @@ const welcome = ref([
   },
   {
     name: "",
-    url: "/gear",
+    url: "/gear/",
     urlText: "",
     src: "EastEndValleyFestival2009-mel-mikee.jpg",
     alt: "Garooba Tent",
@@ -106,7 +106,7 @@ const welcome = ref([
   },
   {
     name: "",
-    url: "https://technotic.co.uk/dusque-logo",
+    url: "https://technotic.co.uk/all-designs/dusque-logo/",
     urlText: "(technotic) dusque-logo t shirt",
     src: "dusque-logo.jpg",
     alt: "dusque logo t shirt 2008",
@@ -114,7 +114,7 @@ const welcome = ref([
   },
   {
     name: "",
-    url: "/gear",
+    url: "/gear/",
     urlText: "",
     src: "pav_raz.jpg",
     alt: "Roland Alderson at PavLive 08",
@@ -122,7 +122,7 @@ const welcome = ref([
   },
   {
     name: "",
-    url: "/raver",
+    url: "/raver/",
     urlText: "more images",
     src: "rave-01a.jpg",
     alt: "Exodus - Clophill Sandpit '97",
@@ -130,7 +130,7 @@ const welcome = ref([
   },
   {
     name: "1993",
-    url: "/gear",
+    url: "/gear/",
     urlText: "",
     src: "barnet-flyer-1993.jpg",
     alt: "SF Control flyer for gigs in London",
@@ -138,7 +138,7 @@ const welcome = ref([
   },
   {
     name: "",
-    url: "https://alien-industries.com/ai-deadcore",
+    url: "https://alien-industries.com/ai-deadcore/",
     urlText: "alien-industries deadcore t shirt",
     src: "deadcore-93.png",
     alt: "deadcore 93 tshirt",
@@ -146,7 +146,7 @@ const welcome = ref([
   },
   {
     name: "SF control inteviewed on Channel 4 Music Program BPM tv show 90s",
-    url: "/video",
+    url: "/video/",
     urlText: "see video",
     src: "sf-control-on-BPM-2.jpg",
     alt: "sf-control on BPM with Dave Dorrell bpm tv show 90s",
@@ -160,7 +160,7 @@ const welcome = ref([
   },
   {
     name: "Group progammed for big success",
-    url: "/gear",
+    url: "/gear/",
     urlText: "",
     src: "control-90.jpg",
     alt: "SF Control are :Lynda & Roland Alderson; Derek Vann",
@@ -184,7 +184,7 @@ const welcome = ref([
   },
   {
     name: "SF's sounds are just out of this world",
-    url: "/gear",
+    url: "/gear/",
     urlText: "",
     src: "control-90-3.jpg",
     alt: "SF Control are out of this world",
@@ -208,7 +208,7 @@ const welcome = ref([
   },
   {
     name: "High hopes for busy band",
-    url: "/gear",
+    url: "/gear/",
     urlText: "",
     src: "control-90-2.jpg",
     alt: "SF Control High hopes",
@@ -232,7 +232,7 @@ const welcome = ref([
   },
   {
     name: "",
-    url: "/gear",
+    url: "/gear/",
     urlText: "",
     src: "grid-single.jpg",
     alt: "SF Control - HMW on the Grid record label",
@@ -240,7 +240,7 @@ const welcome = ref([
   },
   {
     name: "Carnival gives groups their chance to shine",
-    url: "/gear",
+    url: "/gear/",
     urlText: "",
     src: "control-83.jpg",
     alt: "SF Control at Luton Carnival",
@@ -268,7 +268,7 @@ const welcome = ref([
 
   {
     name: "Beyond Control!",
-    url: "/gear",
+    url: "/gear/",
     urlText: "",
     src: "control-83.jpg",
     alt: "SF Control at Luton Carnival",
@@ -289,7 +289,7 @@ const welcome = ref([
   },
   {
     name: "Start",
-    url: "/gear",
+    url: "/gear/",
     urlText: "",
     src: "control-83-2.jpg",
     alt: "1983 - SF Control practice at 33 Luton Arts Centre",
@@ -300,10 +300,7 @@ const welcome = ref([
 <template>
   <PageLayout :pageMeta="pageMeta">
     <template v-slot:pageMid>
-      <div
-        class="mx-auto w-full items-center justify-between pt-20"
-        ref="top"
-      >
+      <div class="mx-auto w-full items-center justify-between pt-20" ref="top">
         <div
           class="mx-auto items-center justify-between lg:w-2/6 sm:w-3/6 w-4/6"
         >
@@ -314,8 +311,44 @@ const welcome = ref([
         <h1
           class="font-display sm:text-5xl text-3xl text-dusque-red text-center py-11 px-2"
         >
-          specializing in dance music for today &amp; the future 
+          specializing in dance music for today &amp; the future
         </h1>
+
+        <div class="bg-neutral-900 text-neutral-100 text-xl mb-4">
+          <h2 class="font-display text-3xl px-2 text-center"></h2>
+          <a :href="/gear/">
+            <NuxtImg
+              class="w-full"
+              src="/dusqueData/img/watford-2014-dusque-2.jpg"
+              alt="Dusque at Watford"
+              title="Dusque at Watford"
+              width="870"
+              height="377"
+              loading="lazy"
+            />
+          </a>
+        </div>
+        <div class="bg-neutral-900 text-neutral-100 ext-xl mb-4">
+          <iframe
+            scrolling="no"
+            class="w-45 mx-auto h-10"
+            src="https://bandcamp.com/band_follow_button_classic/2954371049"
+          ></iframe>
+        </div>
+
+        <div class="bg-neutral-900 text-neutral-100 mb-4 px-4 py-5">
+          <div class="mx-auto max-w-4xl space-y-6 text-center">
+            <section>
+              <p class="text-lg leading-relaxed text-neutral-100">
+                Dusque is an original dance act blending trance, rave, house and
+                techno-funk into a high-energy live sound. Built around synths,
+                bass, samples and club-ready grooves, the project brings
+                together classic electronic influences with a modern,
+                festival-friendly pulse.
+              </p>
+            </section>
+          </div>
+        </div>
 
         <div>
           <div v-for="pic in welcome" :key="pic.id">

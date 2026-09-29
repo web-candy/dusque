@@ -1,7 +1,7 @@
 <script setup>
 const pageMeta = {
   robots: "all",
-  title: "Gear",
+  title: "Gear and Studio Setup",
   canonical: "gear",
   description:
     "dusque - information on musical instruments ,synthezisers - Ableton Live 9 is used on a laptop to run samples these are triggered live via USB MIDI from the Novation Launchkey 49 - with a Sei Bass original 4 string Headless",
@@ -10,25 +10,39 @@ const pageMeta = {
 };
 const welcome = ref([
   {
-    name: "Ableton Live 10",
+    name: "Ableton Live 12",
     url: "/",
-    src: "ableton-live-10.jpg",
-    alt: "ableton live 10 ",
-    text: "Ableton Live 10 is used on a laptop to run samples these are triggered 'live' via USB MIDI from the Arturia Keylab and Novation Launchkey 49. In a similar way as the Prodigy. 'Loops' are played from the pads. ",
+    src: "ableton-12.jpg",
+    alt: "ableton live 12 ",
+    text: "Ableton Live 12 is used on a laptop to run samples these are triggered 'live' via USB MIDI from the Arturia Keylab and Novation Launchkey 49. In a similar way as the Prodigy. 'Loops' are played from the pads. ",
   },
   {
     name: "Keyboard set up",
     url: "/",
-    src: "arturia.jpg",
+    src: "keys-2.jpg",
     alt: "keyboard setup",
-    text: "Two keybords and pc for playing soft synths, samplers and loops",
+    text: "Novation Launchkey 49 is used to play lead lines using samples and softsynths from Ableton and Reason 13. ",
   },
   {
-    name: "Republic of Gamers STRIX",
+    name: "Keyboard set up",
     url: "/",
-    src: "rog-strix.jpg",
-    alt: "ROG Strix gaming pc",
-    text: "ROG Strix - Processors Intel i7 runs Ableton Live and Arturia software",
+    src: "keys-1.jpg",
+    alt: "keyboard setup",
+    text: "The Arturia Keylab 49 is used to control the Ableton sampler/softsynths or Arturia soft synths and Fairlight sampler which supplies the samples. the sequencer is controlled from here too. ",
+  },
+  {
+    name: "Keyboard set up",
+    url: "/",
+    src: "launch-pad.jpg",
+    alt: "keyboard setup",
+    text: "The Launchpad is used to trigger samples and loops from Ableton Live 12. The Launchpad is connected via USB to the laptop.",
+  },
+  {
+    name: "Apple Macbook Air",
+    url: "/",
+    src: "macbook-air-2.jpg",
+    alt: "Apple Macbook Air",
+    text: "Apple Macbook Air - 15 inch M5 runs Ableton Live (loops ,sequencing and sample/synths), Reason 13 (outboard gear & synths) and Arturia software ( soft synths Jup-8, Mini, Prophet and Fairlight sampler).",
   },
   {
     name: "Aturia V-Collection",
@@ -37,19 +51,13 @@ const welcome = ref([
     alt: "Fairlight Sampler",
     text: "Arturia Fairlight software sampler to suply the samples for keyboards, 'loops' are run directly from Ableton and keyboard pads",
   },
+
   {
-    name: "Novation Launchkey 49",
+    name: "Siel Mono Synth",
     url: "/",
-    src: "launchkey-49.jpg",
-    alt: "Launchkey 49",
-    text: "Launchkey MIDI keyboard controller conected via USB mainy for playing lead/top line ",
-  },
-  {
-    name: "Arturia keylab 49",
-    url: "/",
-    src: "arturia-2.jpg",
-    alt: "Arturia keylab 49",
-    text: "Arturia Keylab 49 keaybord controller conected via USB with RGB pads to control the 'loops'",
+    src: "siel-2.jpg",
+    alt: "Siel Mono Synth",
+    text: "Siel Mono Synth is used as a lead synth and to create atmospheric textures and pads for the music. bought in the 1980s. It has a very distinctive sound and is used to create textures and pads and delayed rifs. It also has a custom sf control paint job and radio active stickers. ",
   },
   {
     name: "Zoom U-24 USB Audio Interface",
@@ -58,13 +66,47 @@ const welcome = ref([
     alt: "Zoom U-24 USB Audio Interface",
     text: "Zoom U-24 USB Audio Interface, Two mic/line inputs, Analog Output - Main Out L/R, MIDI I/O, USB recording interface to get the sound out of the laptop",
   },
-
+  {
+    name: "Studio 2",
+    url: "/",
+    src: "studio-2.jpg",
+    alt: "Studio 2",
+    text: "Studio 2 is used for practicing, writing and producing music. It is equipped with random audio gear and software.",
+  },
+  {
+    name: "Lynda's short-scale Bass",
+    url: "/",
+    src: "Sire-1.jpg",
+    alt: "Lynda's Sire Marcus Miller",
+    text: "Sire Marcus Miller",
+  },
+  {
+    name: "",
+    url: "/",
+    src: "Sire-2.jpg",
+    alt: "Lynda's Sire Marcus Miller",
+    text: "Close up of machine head and headstock of Sire Marcus Miller",
+  },
+  {
+    name: "",
+    url: "/",
+    src: "Sire-3.jpg",
+    alt: "Lynda's Sire Marcus Miller",
+    text: "Due to arthritis I wanted to try a short-scale bass. After trying six short-scale basses I found the Sire Marcus Miller, (under £400), to be the best fit. Surprisingly, it was the cheapest option I tried. I find it easy to play and that's the main thing.",
+  },
+  {
+    name: "",
+    url: "/",
+    src: "bass-cab-pedals.jpg",
+    alt: "Lynda's Bass cab and pedals",
+    text: "I use the DigiTech Whammy 5 pedal for different harmonies, especially to thicken up bass parts with a lower octave. The dive-bomb effect is my favourite, and it also has a useful chorus setting. The Electro-Harmonix POG2 creates polyphonic harmonies, with lower-octave and chorus effects similar to the Whammy. It is great for generating ethereal synth sounds. I use the Boss RC-10R Rhythm Loop Station to practise scales with a drum rhythm and over looped chords. My Markbass CMD 121H combo sounds great, with 300W RMS at 8 ohms, a 12-inch speaker, and a 1-inch compression driver with a horn. It is ideal for smaller venues, while the DI output makes it useful for larger venues and for recording.",
+  },
   {
     name: "Lynda's Sei Bass",
     url: "/",
     src: "bass_parts.jpg",
-    alt: "dusque sei bass parts",
-    text: "dusque sei bass parts",
+    alt: "Lynda's Sei Bass parts",
+    text: "Lynda's Sei Bass parts",
     news: [
       // detail text
       {
@@ -172,10 +214,7 @@ const welcome = ref([
 <template>
   <PageLayout :pageMeta="pageMeta">
     <template v-slot:pageMid>
-      <div
-        class="mx-auto w-full items-center justify-between"
-        ref="top"
-      >
+      <div class="mx-auto w-full items-center justify-between" ref="top">
         <div>
           <h1 class="font-display text-5xl text-dusque-red text-center py-11">
             Gear
@@ -186,7 +225,7 @@ const welcome = ref([
                 <h2 class="font-display sm:text-3xl text-xl px-2 text-center">
                   {{ pic.name }}
                 </h2>
-                <router-link :to="pic.url">
+                <NuxtLink :to="pic.url">
                   <NuxtImg
                     class="w-full"
                     :src="'/dusqueData/img/' + pic.src"
@@ -196,7 +235,7 @@ const welcome = ref([
                     height="377"
                     loading="lazy"
                   />
-                </router-link>
+                </NuxtLink>
                 <p class="pb-6 pt-1 px-2">{{ pic.text }}</p>
               </div>
               <div

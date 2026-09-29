@@ -1,7 +1,7 @@
 <script setup>
 const pageMeta = {
   robots: "all",
-  title: "Video",
+  title: "Video Archive",
   canonical: "video",
   description:
     "dusque - bpm tv show 90s, SF control inteviewed on BPM - Channel 4",
@@ -51,14 +51,118 @@ const video = ref([
   <PageLayout :pageMeta="pageMeta">
     <template v-slot:pageMid>
       <div
-        class="mx-auto w-full items-center justify-between"
+        class="relative mx-auto w-full items-center justify-between bg-neutral-900 h-screen"
         ref="top"
       >
-        <div>
+        <div class="w-full relative">
           <h1 class="py-11 text-center font-display text-5xl text-dusque-red">
             Videos
           </h1>
 
+          <!-- vid row -->
+          <div class="">
+            <div class="relative mx-auto mb-8 float-left lg:w-1/2 w-full 2xl:w-1/3">
+              <div class="text-neutral-100 lg:mx-1 2xl:mx-1">
+                <h5 class="text-center font-display sm:text-2xl md:text-lg">
+                  Sinner
+                </h5>
+                <iframe
+                  class="w-full sm:h-55 h-auto mx-auto"
+                  width="560"
+                  height="315"
+                  src="https://www.youtube.com/embed/hjb3vzEzniI?si=WOrrC0XHpu1ngGJ8"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="
+                    accelerometer;
+                    autoplay;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+                <div class="text-sm text-dusque-yellow h-8">
+                  <p class="px-2 py-1">
+                    Sinner - up-to-date-version of 2004 original track from
+                    Dusque - PRS Tunecode 4883812C.
+                  </p>
+                </div>
+              </div>
+            </div>
+       
+            <div class="relative mx-auto mb-8 float-left lg:w-1/2  w-full 2xl:w-1/3">
+              <div class="text-neutral-100 lg:mx-1 2xl:mx-1">
+                <h5 class="text-center font-display sm:text-2xl md:text-lg">
+                  The Man
+                </h5>
+                <iframe
+                  class="w-full sm:h-55 h-auto mx-auto"
+                  width="560"
+                  height="315"
+                  src="https://www.youtube.com/embed/drXFugBopR0?si=1GxY6qHb5HJB7J9b"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="
+                    accelerometer;
+                    autoplay;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+                <div class="text-sm text-dusque-yellow h-8">
+                  <p class="px-2 py-1">(sf-control &copy; 1988 )</p>
+                </div>
+              </div>
+            </div>
+            <div class="relative mx-auto mb-8 float-left lg:w-1/2  w-full 2xl:w-1/3 ">
+              <div class="text-neutral-100 lg:mx-1 2xl:mx-1 invisible">
+                <h5 class="text-center font-display sm:text-2xl md:text-lg">
+                  the man
+                </h5>
+                <iframe
+                  class="w-full sm:h-55 h-auto mx-auto"
+                  width="560"
+                  height="315"
+                  src="https://www.youtube.com/embed/drXFugBopR0?si=1GxY6qHb5HJB7J9b"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="
+                    accelerometer;
+                    autoplay;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+                <div class="text-sm text-dusque-yellow h-8">
+                  <p class="px-2 py-1">(sf-control &copy; 1988 )</p>
+                </div>
+              </div>
+            </div>
+            </div>
+         <div class="text-center text-neutral-500">- the videos above have been recorded 'live' -</div>
+        </div>
+        <div
+          class="relative mx-auto w-full items-center justify-between bg-neutral-900"
+        >
+          <h2
+            class="py-11 text-center font-display text-3xl text-dusque-yellow"
+          >
+            Video Archive
+          </h2>
           <div
             class="mx-auto mb-8 lg:float-left lg:w-1/2 2xl:w-1/3"
             v-for="vid in video"
@@ -85,6 +189,7 @@ const video = ref([
                   "
                   type="video/mp4"
                 />
+                <source :src="vid.src" />
               </video>
               <div class="text-sm text-dusque-yellow">
                 <p class="px-2 py-1" v-html="vid.text"></p>
@@ -94,6 +199,5 @@ const video = ref([
         </div>
       </div>
     </template>
-
   </PageLayout>
 </template>

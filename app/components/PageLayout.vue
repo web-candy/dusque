@@ -25,14 +25,14 @@ useHead({
     { property: "og:description", content: props.pageMeta.description },
     {
       property: "og:url",
-      content: SiteName.sitename + props.pageMeta.canonical,
+      content: SiteName.sitename + props.pageMeta.canonical + '/',
     },
   ],
 
   link: [
     {
       rel: "canonical",
-      href: SiteName.sitename + props.pageMeta.canonical,
+      href: SiteName.sitename + props.pageMeta.canonical + '/',
     },
   ],
 });

@@ -9,12 +9,18 @@ export default defineNuxtConfig({
   vite: {
     plugins: [tailwindcss()] as any,
   },
-  modules: ["@nuxt/image", "@nuxtjs/seo", "@vesp/nuxt-fontawesome", "v-gsap-nuxt", "@pinia/nuxt"],
+  modules: [
+    "@nuxt/image",
+    "@nuxtjs/seo",
+    "@vesp/nuxt-fontawesome",
+    "v-gsap-nuxt",
+    "@pinia/nuxt",
+  ],
   site: {
     url: "https://dusque.net",
     name: "dusque",
     description: "dusque - Join the future",
-    defaultLocale: "en", // not needed if you have @nuxtjs/i18n installed
+    trailingSlash: true, // handles everything if using Nuxt SEO
   },
   app: {
     head: {
@@ -23,13 +29,18 @@ export default defineNuxtConfig({
         lang: "en",
       },
       link: [
+        { rel: "icon", type: "image/x-icon", href: "/favicon.ico" },
         {
           rel: "icon",
           type: "image/png",
           sizes: "16x16",
           href: "/img/favicon-16x16.png",
         },
-
+        {
+          rel: "icon",
+          type: "image/ico",
+          href: "/favicon-32x32.ico",
+        },
         {
           rel: "icon",
           type: "image/png",
@@ -135,6 +146,7 @@ export default defineNuxtConfig({
         "faCircleArrowRight",
         "faCircleArrowLeft",
         "faCirclePlay",
+        "faCircleQuestion",
         "faCircleStop",
       ],
     },
